@@ -2,7 +2,7 @@
 
 **Product designer who ships working software.** I design for digital health and clinical research, and I build with AI agents and MCP. I prototype in code so that teams test real flows, not pictures of flows.
 
-🇮🇹 Italian native · 🇬🇧 English C2 · remote in Europe · [Portfolio](https://guidointerlandi.lovable.app)
+🇮🇹 Italian native · 🇬🇧 English C2 · remote in Europe · [Portfolio](https://www.guidointerlandi.online)
 
 ---
 
@@ -20,11 +20,21 @@ The patient app and care-coordination area for Italy's new public community heal
 
 ---
 
+#### ⭐ Featured: Forfettario Tracker · my own product
+
+<a href="forfettario-tracker"><img src="forfettario-tracker.jpg" alt="Forfettario Tracker landing page and dashboard" width="100%"></a>
+
+A spreadsheet tool for Italian freelancers on the flat-tax regime. It answers one question, *how much should I set aside from this payment?*, and tracks F24 deadlines and the €85k threshold. Designed end to end: product logic, brand, landing page and launch.
+
+**[Case study](forfettario-tracker)** · **[Live site](https://forfettariotracker.it)**
+
+---
+
 #### 🧰 More work
 
 | Project | What it is |
 |---|---|
-| [Forfettario Tracker](https://forfettariotracker.it) | Tracks the revenue threshold for Italian freelancers on the flat-tax regime |
+| [Forfettario Tracker](forfettario-tracker) · [live](https://forfettariotracker.it) | My own product: tells Italian flat-tax freelancers how much to set aside for tax and INPS on every payment, and tracks the €85k threshold. [Case study](forfettario-tracker) |
 | AXEL Protocol *(coming soon)* | Governance audits for AI agents and MCP servers, life sciences first |
 | Superpower *(coming soon)* | iOS day tracker with a comic-book hero theme, for people in recovery from addiction |
 | Snip *(coming soon)* | Finds recurring card charges across your banks |
