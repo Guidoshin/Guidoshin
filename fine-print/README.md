@@ -20,7 +20,7 @@
 | **Product** | Fine Print: a website that finds studies recruiting now on ClinicalTrials.gov and explains them in plain words |
 | **Users** | People thinking about joining a trial, and the family members helping them |
 | **My role** | Product designer. Problem framing, flows, UI, brand, design system and the coded product |
-| **Scope** | A working site on desktop and phone, in five languages, with light and dark modes |
+| **Scope** | A working site on desktop and phone, in six languages, with light and dark modes |
 | **Tools** | Figma, FigJam, React, TypeScript, [AI Connect](https://github.com/tensorpass/aiconnect) by TensorPass, Claude, Playwright |
 
 ## The problem
@@ -76,9 +76,24 @@ The message then opens in the person's own email. Nothing is sent from the site.
 
 A study can be recruiting in one country while its site in yours is still closed. For type 2 diabetes in Italy on 22 December 2026, a simple search listed 40 studies. Only 34 had a site recruiting there, so those are the ones Fine Print shows.
 
-### 6. Five languages, mirrored where it matters
+Cities had a second problem. Study teams type their own, so the registry holds both Rome and Roma. Breast cancer in Rome found 27 studies on 23 December 2026. Asking for both names finds 65.
 
-English, French, Hebrew, Arabic and Chinese. In Hebrew and Arabic the whole layout mirrors, including the line between the two sides. The record stays in English, because it is the source.
+### 6. A map for people choosing where
+
+The map counts the studies recruiting in each country and city, with their stage and who can join.
+
+- **Circles, not coloured countries:** a circle's area is the count, so a large country doesn't look busier than it is. The bars beside the globe hold the same numbers.
+- **The same pink line** ties a country's name to its place on the globe.
+
+![The map in Italian, with Italy chosen and its studies on breast cancer by city](media/09-map.jpg)
+
+### 7. Published papers, only when asked
+
+Under each record, a button looks for papers on PubMed and says what it sends. Reviews appear only for a medicine named in the paper's title, because looser searches brought papers that had nothing to do with the study.
+
+### 8. Six languages, mirrored where it matters
+
+English, Italian, French, Hebrew, Arabic and Chinese. An Italian visitor can type *Tumore al seno* and *Roma*, and the site asks the English registry with the right words. In Hebrew and Arabic the whole layout mirrors, including the line between the two sides. The record stays in English, because it is the source.
 
 | Phone | Arabic, in dark mode |
 |---|---|
@@ -98,7 +113,7 @@ The look comes from a medicine leaflet: one ink, thin paper, tiny type and a hig
 2. **Reference research** on award-winning sites, for the idea of a page split by a seam.
 3. **Design and code together.** I worked with Claude on both, and directed and reviewed the work on the running site, not on static pictures.
 4. **Checked against the source.** I compared the site's search with the registry through a ClinicalTrials.gov MCP connector, which is how the 40 against 34 difference came up.
-5. **Tested the flows:** 15 unit tests and 6 browser tests, covering the quote check, the strike-outs and all five languages.
+5. **Tested the flows:** 23 unit tests and 9 browser tests, covering the quote check, the strike-outs, the map and all six languages.
 6. **Design system in Figma:** colour, type and components, linked to the landing page and the key screens.
 
 ## What I would test next
@@ -110,7 +125,7 @@ The look comes from a medicine leaflet: one ink, thin paper, tiny type and a hig
 ## About this case study
 
 - The study in the screenshots is a real public record, NCT06641466, saved on 22 December 2026. The person and the AI's answers are made up.
-- Fine Print has not been tested with patients yet. The French, Hebrew, Arabic and Chinese texts were drafted with AI and need a native review.
-- It explains public records. It isn't medical advice, and it isn't affiliated with ClinicalTrials.gov or the U.S. National Library of Medicine.
+- Fine Print has not been tested with patients yet. The Italian, French, Hebrew, Arabic and Chinese texts were drafted with AI and need a native review.
+- It explains public records. It isn't medical advice, and it isn't affiliated with ClinicalTrials.gov, PubMed or the U.S. National Library of Medicine.
 
 © 2026 Guido Interlandi. The code is open source under Apache 2.0.

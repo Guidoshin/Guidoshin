@@ -27,7 +27,8 @@ The patient app and care-coordination area for Italy's new public community heal
 A website that helps people read a clinical trial before they say yes. It finds studies recruiting now on ClinicalTrials.gov, and the visitor's own AI puts the record into plain words. It covers:
 - every AI sentence tied to its line in the official record, and checked word for word;
 - a message to the study team where you strike out what you'd rather not share;
-- five languages, with a mirrored layout for Hebrew and Arabic.
+- a globe that counts the studies recruiting in each country and city;
+- six languages, with a mirrored layout for Hebrew and Arabic.
 
 **[Case study](fine-print)** · **[Live site](https://fine-print-trials.netlify.app)** · **[Code](https://github.com/Guidoshin/fineprint)** · **[Figma](https://www.figma.com/design/r9cvprsRs4j7b1AxVWM39D)** · **[Discovery board](https://www.figma.com/board/s4u3sdKhq8mzSLFfkJPRd7)**
 
