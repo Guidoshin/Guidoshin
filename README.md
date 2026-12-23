@@ -30,7 +30,7 @@ A website that helps people read a clinical trial before they say yes. It finds 
 - a globe that counts the studies recruiting in each country and city;
 - six languages, with a mirrored layout for Hebrew and Arabic.
 
-**[Case study](fine-print)** · **[Live site](https://fine-print-trials.netlify.app)** · **[Code](https://github.com/Guidoshin/fineprint)** · **[Figma](https://www.figma.com/design/r9cvprsRs4j7b1AxVWM39D)** · **[Discovery board](https://www.figma.com/board/s4u3sdKhq8mzSLFfkJPRd7)**
+**[Case study](fine-print)** · **[Live site](https://fineprinttrials.com)** · **[Code](https://github.com/Guidoshin/fineprint)** · **[Figma](https://www.figma.com/design/r9cvprsRs4j7b1AxVWM39D)** · **[Discovery board](https://www.figma.com/board/s4u3sdKhq8mzSLFfkJPRd7)**
 
 ---
 

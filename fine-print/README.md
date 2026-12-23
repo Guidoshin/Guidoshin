@@ -6,7 +6,7 @@
 
 **Deliverables:**
 
-- 🌐 [Live site](https://fine-print-trials.netlify.app). Press *See an example* for the whole flow, with no AI account needed.
+- 🌐 [Live site](https://fineprinttrials.com). Press *See an example* for the whole flow, with no AI account needed.
 - 💻 [Code](https://github.com/Guidoshin/fineprint). React and TypeScript, with tests.
 - 🎨 [Figma file](https://www.figma.com/design/r9cvprsRs4j7b1AxVWM39D). Landing page, key screens, design system and brand.
 - 🗺️ [Discovery board](https://www.figma.com/board/s4u3sdKhq8mzSLFfkJPRd7). Problem, value, sitemap and user stories in FigJam.
