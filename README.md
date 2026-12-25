@@ -1,8 +1,8 @@
 ### Hi, I'm Guido 👋
 
-**Product designer who ships working software.** I design for digital health and clinical research, and I build with AI agents and MCP. I prototype in code so that teams test real flows, not pictures of flows.
+**Product designer who ships working software.** I also work as front end, or product owner. +10 years in Tech I have led 0 to 1 products and post launch with GTM strategies. I design for digital health and clinical research, and I build with AI agents and MCP. I prototype in code so that teams test real flows, not pictures of flows.
 
-🇮🇹 Italian native · 🇬🇧 English C2 · remote in Europe · [Portfolio](https://www.guidointerlandi.online)
+🇮🇹 Italian native · 🇬🇧 English C2 · remote in Europe, UK right to work · [Design Portfolio](https://www.guidointerlandi.online) [Personal](https://guidoproduct.netlify.app/)
 
 ---
 
